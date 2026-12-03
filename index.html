@@ -15,16 +15,18 @@
         body {
             background: #ffffff;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
         }
 
+        /* Centratura indipendente da eventuali elementi extra inseriti nel body (es. estensioni del browser) */
         .container {
             width: 100%;
             max-width: 900px;
+            min-height: 100vh;
+            margin: 0 auto;
             padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
         /* SETUP PHASE */
