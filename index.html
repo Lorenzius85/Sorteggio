@@ -787,7 +787,9 @@
                 "Mescolamento Fisher-Yates (variante di Durstenfeld) dell'elenco dei numeri ammessi in ordine crescente: " +
                 "per i da n-1 a 1, j = intero casuale in [0, i] e scambio degli elementi i e j. " +
                 "I primi numeri dell'elenco mescolato sono gli effettivi, i successivi le riserve.";
+            const pr = lastRun.params;
             const blocchi = [
+                { t: 'Parametri:', v: [`N° min: ${pr.min}  -  N° max: ${pr.max}  -  N° effettivi: ${pr.nEff}  -  N° riserva: ${pr.nRis}`] },
                 { t: 'Seed di generazione (256 bit, esadecimale):', v: [lastRun.seedHex], mono: true },
                 { t: 'Algoritmo:', v: [ALGORITMO_PDF] }
             ];
